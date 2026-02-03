@@ -1,0 +1,13 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: blue;
+}
+
+.listItems {
+}
+.listItem {
+  color: rgb(24, 233, 118);
+  text-decoration: line-through;
+}
